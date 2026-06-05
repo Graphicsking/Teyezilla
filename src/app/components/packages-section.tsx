@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { withBasePath } from "../lib/site-paths";
 
 const tabs = [
   { label: "Beach Gateaways", count: 10, icon: "beach", active: true },
@@ -13,37 +14,37 @@ const packages = [
   {
     title: "Diani Vacation Stay",
     location: "Diani",
-    image: "/images/package-1.png",
+    image: withBasePath("/images/package-1.png"),
     alt: "Palm tree on a white beach in Diani",
   },
   {
     title: "Monaco Grand Prix",
     location: "Monaco",
-    image: "/images/package-2.png",
+    image: withBasePath("/images/package-2.png"),
     alt: "Formula race car speeding around a track",
   },
   {
     title: "Serengeti National Park",
     location: "Tanzania",
-    image: "/images/package-3.png",
+    image: withBasePath("/images/package-3.png"),
     alt: "Large herds crossing the Serengeti plains",
   },
   {
     title: "Diani Vacation Stay",
     location: "Diani",
-    image: "/images/package-4.png",
+    image: withBasePath("/images/package-4.png"),
     alt: "Luxury resort pool at dusk",
   },
   {
     title: "Monaco Grand Prix",
     location: "Monaco",
-    image: "/images/package-5.png",
+    image: withBasePath("/images/package-5.png"),
     alt: "Antelope silhouetted against a vivid sunset",
   },
   {
     title: "Serengeti National Park",
     location: "Tanzania",
-    image: "/images/package-6.png",
+    image: withBasePath("/images/package-6.png"),
     alt: "People watching a colorful concert stage",
   },
 ];

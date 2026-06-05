@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import { withBasePath } from "../lib/site-paths";
 
 const navItems = ["Home", "Explore Packages", "Hotel Bookings", "About Us"];
 
@@ -73,19 +74,19 @@ const searchFields = [
 
 const heroSlides = [
   {
-    image: "/images/hero-1.png",
+    image: withBasePath("/images/hero-1.png"),
     alt: "Travelers relaxing on a safari boat under a canvas shade",
   },
   {
-    image: "/images/hero-2.png",
+    image: withBasePath("/images/hero-2.png"),
     alt: "Rhinoceroses grazing across an open safari landscape",
   },
   {
-    image: "/images/hero-3.png",
+    image: withBasePath("/images/hero-3.png"),
     alt: "Luxury hotel loungers overlooking sunlit mountain ranges",
   },
   {
-    image: "/images/hero-4.png",
+    image: withBasePath("/images/hero-4.png"),
     alt: "Campers watching sunset from a mountain campsite",
   },
 ];
@@ -130,7 +131,7 @@ export function HeroCarousel() {
           aria-label="Teyezilla Adventures home"
         >
           <Image
-            src="/images/logo.png"
+            src={withBasePath("/images/logo.png")}
             alt="Teyezilla Adventures"
             fill
             priority
