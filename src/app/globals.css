@@ -100,7 +100,7 @@
   --color-neutral-zircon: var(--palette-neutral-zircon);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-open-sans), Arial, Helvetica, sans-serif;
+  --font-sans: var(--font-geist), Arial, Helvetica, sans-serif;
 
   --text-heading-1: 6rem;
   --text-heading-1--line-height: 1.2;
@@ -144,7 +144,7 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-open-sans), Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist), Arial, Helvetica, sans-serif;
 }
 
 @layer base {
